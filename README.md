@@ -45,10 +45,11 @@
 ### 个人项目
 
 - [AKEDatabase](https://www.akedata.wiki/) ：明日方舟：终末地数据库
-- [AKEData](https://github.com/NagiYume/AKEData)：终末地数据仓库</p>*`(Not yet public.)`*
+- [AKEData](https://github.com/NagiYume/AKEData)：终末地数据仓库 _`(Not yet public.)`_
 - [AKE Scanner](https://github.com/NagiYume/AKE_Scanner)：终末地扫码器，支持从直播流抢码
 - [NagiYume/Starward](https://github.com/NagiYume/Starward)：游戏启动器（支持终末地）
-- [AKEBluePrint](https://github.com/NagiYume/AKEBluePrint)：终末地蓝图码跨服生成器</p>*`(Not yet public.)`*
+- [AKEBluePrint](https://github.com/NagiYume/AKEBluePrint)：终末地蓝图码跨服生成器 _`(Not yet public.)`_
+- [AKE-Metrics](https://github.com/NagiYume/AKE-Metrics)：AKEData网站数据统计可视化_`(Not yet public.)`_
 - [TurnBasedGameServerTracker](https://github.com/NagiYume/TurnBasedGameServerTracker)：某回合制游戏服务器开服状态查询
 
 
