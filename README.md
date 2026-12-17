@@ -37,7 +37,7 @@
 
 ### 关于我
 
-- 🌱 Key社粉丝，喜欢Nagisa，Shiroha
+- 🌱 Key社粉丝，喜欢Nagisa，Shiroha，Kanade
 - 🎮 终末地，戴森球计划，英雄联盟，星穹铁道，三角洲行动
 - 🏫 SCUT 机械电子工程 本科
 - 📫 [GitHub](https://github.com/NagiYume) · [哔哩哔哩](https://space.bilibili.com/694452100)
